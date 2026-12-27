@@ -305,7 +305,7 @@ def plot_heatmap(A, B, U, Af, Bf, inside, plane, title):
     if inside.any():
         ax.contour(Af, Bf, inside.astype(float), levels=[0.5], colors="cyan", linewidths=2)
 
-    cb = fig.colorbar(cf, ax=ax, label="Потенциал φ (шкала растянута у максимума)")
+    cb = fig.colorbar(cf, ax=ax, label="Потенциал φ")
 
     fractions = np.array([0, 0.01, 0.05, 0.2, 0.5, 1.0])
     tick_values = vmax - D * fractions
